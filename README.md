@@ -126,7 +126,7 @@ Without them there is no such marker, so after updating:
 
 ## Development
 
-For development you need Ruby 4.0 (see `.ruby-version`). On a Mac, I recommend [rbenv](https://github.com/rbenv/rbenv).
+For development you need Ruby 4.1 (see `.ruby-version`). On a Mac, I recommend [rbenv](https://github.com/rbenv/rbenv).
 
 ### Run the app
 
