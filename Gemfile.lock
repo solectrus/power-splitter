@@ -54,7 +54,7 @@ GEM
     rake (13.4.2)
     redis-client (0.32.0)
       connection_pool
-    regexp_parser (2.14.1)
+    regexp_parser (2.14.2)
     rexml (3.5.3)
     rspec (3.13.2)
       rspec-core (~> 3.13.0)
@@ -92,7 +92,7 @@ GEM
     rubocop-rake (0.7.1)
       lint_roller (~> 1.1)
       rubocop (>= 1.72.1)
-    rubocop-rspec (3.11.0)
+    rubocop-rspec (3.12.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
     rubocop-thread_safety (0.8.0)
