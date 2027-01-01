@@ -152,4 +152,4 @@ bundle exec rubocop
 
 ## License
 
-Copyright (c) 2024-2026 Georg Ledermann <georg@ledermann.dev>
+Copyright (c) 2024-2027 Georg Ledermann <georg@ledermann.dev>

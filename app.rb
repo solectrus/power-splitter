@@ -40,7 +40,7 @@ logger.info 'Power Splitter for SOLECTRUS, ' \
               "Version #{AppVersion.current || '<unknown>'}, " \
               "built at #{buildtime}"
 logger.info "Using #{RUBY_DESCRIPTION}"
-logger.info 'Copyright (c) 2024-2026 Georg Ledermann <georg@ledermann.dev>'
+logger.info 'Copyright (c) 2024-2027 Georg Ledermann <georg@ledermann.dev>'
 logger.info 'https://github.com/solectrus/power-splitter'
 logger.info "\n"
 
